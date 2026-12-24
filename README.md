@@ -24,17 +24,17 @@ Judged on conversion, you would have dropped a price that may earn more. Judged 
 In Claude Code:
 
 ```
-/plugin marketplace add ABurakk/paywall-expert
+/plugin marketplace add adaptyteam/paywall-expert
 /plugin install paywall-expert@paywall-expert
 ```
 
 Or as a plain skill, which gives you the short `/paywall-expert` command:
 
 ```bash
-git clone https://github.com/ABurakk/paywall-expert ~/.claude/skills/paywall-expert
+git clone https://github.com/adaptyteam/paywall-expert ~/.claude/skills/paywall-expert
 ```
 
-For Codex, Cursor and other agents: `npx skills add ABurakk/paywall-expert`
+For Codex, Cursor and other agents: `npx skills add adaptyteam/paywall-expert`
 
 Start a new session afterwards. As a plugin, the command is `/paywall-expert:paywall-expert`. The calculator needs Python 3.8+ and no packages.
 
